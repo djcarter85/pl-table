@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T11:19Z",
+  "lastUpdated": "2026-12-02T17:55Z",
   "matchesPlayed": 12,
   "table": [
     {
@@ -133,6 +133,11 @@
           "name": "AVL",
           "matchesPlayedOffset": 0,
           "bracket": null
+        },
+        {
+          "name": "COV",
+          "matchesPlayedOffset": 1,
+          "bracket": null
         }
       ]
     },
@@ -154,12 +159,7 @@
         },
         {
           "name": "IPS",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "COV",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
