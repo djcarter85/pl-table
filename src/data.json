@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T21:53Z",
+  "lastUpdated": "2026-12-04T11:20Z",
   "matchesPlayed": 13,
   "table": [
     {
@@ -92,6 +92,11 @@
       "points": 19,
       "clubs": [
         {
+          "name": "TOT",
+          "matchesPlayedOffset": 0,
+          "bracket": null
+        },
+        {
           "name": "CHE",
           "matchesPlayedOffset": 0,
           "bracket": null
@@ -109,11 +114,6 @@
         {
           "name": "HUL",
           "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "TOT",
-          "matchesPlayedOffset": -1,
           "bracket": null
         },
         {
@@ -165,6 +165,11 @@
       "points": 12,
       "clubs": [
         {
+          "name": "FUL",
+          "matchesPlayedOffset": 0,
+          "bracket": null
+        },
+        {
           "name": "IPS",
           "matchesPlayedOffset": 0,
           "bracket": null
@@ -173,13 +178,7 @@
     },
     {
       "points": 11,
-      "clubs": [
-        {
-          "name": "FUL",
-          "matchesPlayedOffset": -1,
-          "bracket": null
-        }
-      ]
+      "clubs": []
     },
     {
       "points": 10,
