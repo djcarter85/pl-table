@@ -1,16 +1,20 @@
 {
-  "lastUpdated": "2026-12-06T03:36Z",
+  "lastUpdated": "2026-12-07T03:52Z",
   "matchesPlayed": 14,
   "table": [
     {
-      "points": 30,
+      "points": 31,
       "clubs": [
         {
           "name": "ARS",
-          "matchesPlayedOffset": -1,
+          "matchesPlayedOffset": 0,
           "bracket": "championsLeague"
         }
       ]
+    },
+    {
+      "points": 30,
+      "clubs": []
     },
     {
       "points": 29,
@@ -96,23 +100,24 @@
     },
     {
       "points": 20,
-      "clubs": []
+      "clubs": [
+        {
+          "name": "TOT",
+          "matchesPlayedOffset": 0,
+          "bracket": null
+        }
+      ]
     },
     {
       "points": 19,
       "clubs": [
         {
-          "name": "TOT",
-          "matchesPlayedOffset": -1,
+          "name": "AVL",
+          "matchesPlayedOffset": 0,
           "bracket": null
         },
         {
           "name": "NEW",
-          "matchesPlayedOffset": -1,
-          "bracket": null
-        },
-        {
-          "name": "AVL",
           "matchesPlayedOffset": 0,
           "bracket": null
         }
@@ -120,17 +125,17 @@
     },
     {
       "points": 18,
-      "clubs": []
-    },
-    {
-      "points": 17,
       "clubs": [
         {
           "name": "EVE",
-          "matchesPlayedOffset": -1,
+          "matchesPlayedOffset": 0,
           "bracket": null
         }
       ]
+    },
+    {
+      "points": 17,
+      "clubs": []
     },
     {
       "points": 16,
@@ -158,20 +163,26 @@
     },
     {
       "points": 13,
-      "clubs": []
+      "clubs": [
+        {
+          "name": "FUL",
+          "matchesPlayedOffset": 0,
+          "bracket": null
+        }
+      ]
     },
     {
       "points": 12,
       "clubs": [
         {
-          "name": "FUL",
-          "matchesPlayedOffset": -1,
-          "bracket": null
-        },
-        {
           "name": "IPS",
           "matchesPlayedOffset": 0,
           "bracket": null
+        },
+        {
+          "name": "SUN",
+          "matchesPlayedOffset": 0,
+          "bracket": "relegation"
         }
       ]
     },
@@ -191,13 +202,7 @@
     },
     {
       "points": 9,
-      "clubs": [
-        {
-          "name": "SUN",
-          "matchesPlayedOffset": -1,
-          "bracket": "relegation"
-        }
-      ]
+      "clubs": []
     },
     {
       "points": 8,
