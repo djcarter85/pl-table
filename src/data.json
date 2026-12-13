@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T12:01Z",
+  "lastUpdated": "2026-12-13T09:50Z",
   "matchesPlayed": 14,
   "table": [
     {
@@ -22,28 +22,34 @@
     },
     {
       "points": 28,
-      "clubs": []
-    },
-    {
-      "points": 27,
       "clubs": [
         {
           "name": "MCI",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": "championsLeague"
         }
       ]
     },
     {
-      "points": 26,
+      "points": 27,
       "clubs": []
+    },
+    {
+      "points": 26,
+      "clubs": [
+        {
+          "name": "LIV",
+          "matchesPlayedOffset": 1,
+          "bracket": "championsLeague"
+        }
+      ]
     },
     {
       "points": 25,
       "clubs": [
         {
-          "name": "LIV",
-          "matchesPlayedOffset": 0,
+          "name": "BRE",
+          "matchesPlayedOffset": 1,
           "bracket": "championsLeague"
         }
       ]
@@ -54,7 +60,12 @@
         {
           "name": "BHA",
           "matchesPlayedOffset": 0,
-          "bracket": "championsLeague"
+          "bracket": null
+        },
+        {
+          "name": "LEE",
+          "matchesPlayedOffset": 1,
+          "bracket": null
         }
       ]
     },
@@ -62,8 +73,8 @@
       "points": 23,
       "clubs": [
         {
-          "name": "LEE",
-          "matchesPlayedOffset": 0,
+          "name": "CHE",
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
@@ -72,18 +83,13 @@
       "points": 22,
       "clubs": [
         {
-          "name": "BRE",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "CHE",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
           "name": "BOU",
           "matchesPlayedOffset": 0,
+          "bracket": null
+        },
+        {
+          "name": "NEW",
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
@@ -113,11 +119,6 @@
       "clubs": [
         {
           "name": "AVL",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "NEW",
           "matchesPlayedOffset": 0,
           "bracket": null
         }
@@ -166,7 +167,7 @@
       "clubs": [
         {
           "name": "FUL",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
@@ -175,13 +176,13 @@
       "points": 12,
       "clubs": [
         {
-          "name": "IPS",
+          "name": "SUN",
           "matchesPlayedOffset": 0,
           "bracket": null
         },
         {
-          "name": "SUN",
-          "matchesPlayedOffset": 0,
+          "name": "IPS",
+          "matchesPlayedOffset": 1,
           "bracket": "relegation"
         }
       ]
