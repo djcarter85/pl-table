@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T01:46Z",
+  "lastUpdated": "2026-12-20T01:31Z",
   "matchesPlayed": 15,
   "table": [
     {
@@ -22,7 +22,13 @@
     },
     {
       "points": 31,
-      "clubs": []
+      "clubs": [
+        {
+          "name": "MCI",
+          "matchesPlayedOffset": 1,
+          "bracket": "championsLeague"
+        }
+      ]
     },
     {
       "points": 30,
@@ -30,17 +36,17 @@
     },
     {
       "points": 29,
-      "clubs": []
-    },
-    {
-      "points": 28,
       "clubs": [
         {
-          "name": "MCI",
-          "matchesPlayedOffset": 0,
+          "name": "LIV",
+          "matchesPlayedOffset": 1,
           "bracket": "championsLeague"
         }
       ]
+    },
+    {
+      "points": 28,
+      "clubs": []
     },
     {
       "points": 27,
@@ -49,25 +55,29 @@
           "name": "BHA",
           "matchesPlayedOffset": 0,
           "bracket": "championsLeague"
+        },
+        {
+          "name": "LEE",
+          "matchesPlayedOffset": 1,
+          "bracket": null
         }
       ]
     },
     {
       "points": 26,
-      "clubs": [
-        {
-          "name": "LIV",
-          "matchesPlayedOffset": 0,
-          "bracket": "championsLeague"
-        }
-      ]
+      "clubs": []
     },
     {
       "points": 25,
       "clubs": [
         {
           "name": "BRE",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
+          "bracket": null
+        },
+        {
+          "name": "NEW",
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
@@ -77,12 +87,7 @@
       "clubs": [
         {
           "name": "HUL",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "LEE",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
@@ -94,6 +99,11 @@
           "name": "CHE",
           "matchesPlayedOffset": 0,
           "bracket": null
+        },
+        {
+          "name": "BOU",
+          "matchesPlayedOffset": 1,
+          "bracket": null
         }
       ]
     },
@@ -102,16 +112,6 @@
       "clubs": [
         {
           "name": "AVL",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "NEW",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "BOU",
           "matchesPlayedOffset": 0,
           "bracket": null
         }
@@ -126,7 +126,7 @@
       "clubs": [
         {
           "name": "TOT",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
@@ -151,18 +151,19 @@
     },
     {
       "points": 16,
-      "clubs": []
+      "clubs": [
+        {
+          "name": "COV",
+          "matchesPlayedOffset": 1,
+          "bracket": null
+        }
+      ]
     },
     {
       "points": 15,
       "clubs": [
         {
           "name": "NFO",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        },
-        {
-          "name": "COV",
           "matchesPlayedOffset": 0,
           "bracket": null
         }
@@ -177,7 +178,7 @@
       "clubs": [
         {
           "name": "FUL",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": null
         },
         {
