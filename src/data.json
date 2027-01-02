@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T03:22Z",
+  "lastUpdated": "2027-01-02T02:58Z",
   "matchesPlayed": 18,
   "table": [
     {
@@ -56,9 +56,14 @@
       "points": 33,
       "clubs": [
         {
+          "name": "LEE",
+          "matchesPlayedOffset": 1,
+          "bracket": "championsLeague"
+        },
+        {
           "name": "LIV",
           "matchesPlayedOffset": 0,
-          "bracket": "championsLeague"
+          "bracket": null
         }
       ]
     },
@@ -72,13 +77,7 @@
     },
     {
       "points": 30,
-      "clubs": [
-        {
-          "name": "LEE",
-          "matchesPlayedOffset": 0,
-          "bracket": null
-        }
-      ]
+      "clubs": []
     },
     {
       "points": 29,
@@ -170,7 +169,7 @@
         },
         {
           "name": "EVE",
-          "matchesPlayedOffset": 0,
+          "matchesPlayedOffset": 1,
           "bracket": null
         }
       ]
